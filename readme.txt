@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 sudo raspi-config (setup timezone, WLAN country (to enable rfkill))
 Activate SSH interface
 Activate I2C interface
@@ -12,12 +11,12 @@ cat /etc/wpa_supplicant/wpa_supplicant.conf
     country=FR
 
     network={
-	    ssid="littleking2"
+	    ssid="ssid1"
 	    psk="xxxxx"
     }
 
     network={
-	    ssid="littleking"
+	    ssid="ssid2"
 	    psk="xxxxx"
     }
 
@@ -67,7 +66,7 @@ dtparam=act_led_gpio=24 #pi zero
 
 
 =======
->>>>>>> origin/main
+
 ssh pi@secondaryh.local
 pwd: default
 
